@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Safaa El-Hawy — UI/UX Designer & Product Design Portfolio. Creating user-centered, intuitive digital experiences.">
+  <title>SAFA ELSHAMY — Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- Particles Background -->
+  <div class="particles" aria-hidden="true"></div>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="navbar" id="navbar">
+    <a href="#home" class="nav-logo logo-accent">Safa Elshamy</a>
+    <ul class="nav-links">
+      <li><a href="#home" class="nav-link active">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+      <div class="nav-travel-star" aria-hidden="true"><span class="nav-travel-star-inner">✦</span></div>
+    </ul>
+    <div class="nav-actions">
+      <a href="https://drive.google.com/file/d/1OXC8VYqmXVyEqe6VWFaHS--vuz_zGTvi/view?usp=drivesdk" target="_blank"
+        rel="noopener noreferrer" class="nav-cta">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round" style="margin-right:6px;">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+          <polyline points="7 10 12 15 17 10"></polyline>
+          <line x1="12" y1="15" x2="12" y2="3"></line>
+        </svg>
+        Download CV
+      </a>
+      <button class="mobile-toggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="home">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="deco-circle c1" aria-hidden="true"></div>
+    <div class="deco-circle c2" aria-hidden="true"></div>
+    <div class="deco-circle c3" aria-hidden="true"></div>
+    <span class="deco-star hero-star-1" aria-hidden="true"></span>
+    <span class="deco-star s2 hero-star-2" aria-hidden="true"></span>
+    <span class="deco-star s3 hero-star-3" aria-hidden="true"></span>
+
+    <div class="hero-content">
+      <div class="hero-text sr">
+        <div class="hero-label">
+          <span class="deco-star"></span> Product Designer & UI/UX
+        </div>
+        <h1 class="hero-title">
+          Hi, I'm <span class="gradient-text">Safa</span><br>
+          UI/UX Designer
+        </h1>
+        <p class="hero-desc">
+          I turn complex ideas into seamless digital experiences —
+          where beauty meets usability.
+        </p>
+        <div class="hero-buttons">
+          <button class="btn-primary" onclick="document.getElementById('projects').scrollIntoView({behavior:'smooth'})">
+            View Projects
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" style="margin-left:6px;">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </button>
+          <button class="btn-outline" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+            Contact Me
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" style="margin-left:6px;">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+          </button>
+        </div>
+        <div class="loading-dots" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+
+      <div class="hero-visual sr-right">
+        <div class="hero-image-wrapper">
+          <div class="animated-bg-shape" aria-hidden="true"></div>
+          <div class="main-portrait" style="cursor:pointer;">
+            <div class="flip-inner">
+              <div class="flip-front">
+                <img src="./f95d0019-1707-48a9-951b-510eaa40d760.jfif" alt="Designer portrait">
+              </div>
+              <div class="flip-back">
+                <div class="flip-back-content">
+                  <div class="flip-back-accent-line"></div>
+                  <p class="flip-back-quote">"Design is not just how it looks, it's how it works and feels."</p>
+                  <ul class="flip-back-skills">
+                    <li>UI / UX Design</li>
+                    <li>Product design</li>
+                    <li>Design System</li>
+                    <li>Interaction Design</li>
+                  </ul>
+                  <div class="flip-back-status">
+                    <span class="status-dot"></span>
+                    Available for freelance
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="passion-badge">
+            <span class="deco-star s2" style="position:absolute; top:10px; right:15px; font-size:1.4rem;"></span>
+            Designing<br>with <span class="badge-accent">purpose</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section class="about" id="about">
+    <div class="deco-circle c1" aria-hidden="true"></div>
+    <div class="deco-circle c2" aria-hidden="true"></div>
+    <div class="about-pulse-circle" aria-hidden="true"></div>
+    <div class="section-container">
+      <div class="section-header sr">
+        <h2 class="section-title">ABOUT ME</h2>
+        <span class="deco-star" aria-hidden="true"></span>
+        <div class="section-line"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-text sr-left">
+          <!-- <p>I'm a UI/UX Designer and a Computer Science graduate (Class of 2025). I'm passionate about creating
+            user-centered, intuitive digital experiences that balance usability and aesthetics.</p>
+          <p>I focus on designing clean interfaces, providing UX journeys, and solving real problems through thoughtful
+            design. I'm always learning and exploring new ways to enhance user experience and build impactful products.
+          </p> -->
+          <p>
+            I’m Safaa Elshamy, a UI/UX Designer with a Computer Science background (2025, GPA 3.75).
+
+            To me, design is more than visuals—it’s a process, a journey that starts with understanding and ends with
+            impact. I focus on crafting clean, thoughtful experiences that feel as good as they look.
+
+            Always exploring, always refining, always designing with purpose.
+          </p>
+          <div class="about-stats">
+            <div class="stat-card">
+              <div class="stat-number">+1</div>
+              <div class="stat-label">Years of Experience</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number">+12</div>
+              <div class="stat-label">Projects</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number">+5</div>
+              <div class="stat-label">Clients</div>
+            </div>
+          </div>
+        </div>
+        <div class="about-visual sr-right">
+          <div class="about-image-glow" aria-hidden="true"></div>
+          <div class="tool-mountain staircase-mountain">
+            <!-- Central Pivot -->
+            <div class="tool-pill-wrapper"
+              style="--tx: 0px; --ty: -130px; --start-x: 0px; --start-y: -300px; --rot: -8deg; --intro-delay: 0.8s; --z: 7; --i: 0;">
+              <div class="tool-pill" style="--delay: 0s;">
+                <div class="tool-icon" style="background:transparent;"><svg viewBox="0 0 38 57">
+                    <path fill="#f24e1e" d="M19 28.5a9.5 9.5 0 1 1 19 0 9.5 9.5 0 0 1-19 0z" />
+                    <path fill="#ff7262" d="M0 9.5A9.5 9.5 0 0 1 9.5 0H19v19H9.5A9.5 9.5 0 0 1 0 9.5z" />
+                    <path fill="#1abcfe" d="M0 28.5A9.5 9.5 0 0 1 9.5 19H19v19H9.5A9.5 9.5 0 0 1 0 28.5z" />
+                    <path fill="#0acf83" d="M0 47.5A9.5 9.5 0 0 1 9.5 38H19v9.5a9.5 9.5 0 1 1-19 0z" />
+                    <path fill="#a259ff" d="M19 0h9.5a9.5 9.5 0 1 1 0 19H19V0z" />
+                  </svg></div>
+                Figma
+              </div>
+            </div>
+            <!-- Orbiting Upper Level -->
+            <div class="tool-pill-wrapper"
+              style="--tx: 110px; --ty: -80px; --start-x: 300px; --start-y: -200px; --rot: 5deg; --intro-delay: 0.6s; --z: 6; --i: 1;">
+              <div class="tool-pill" style="--delay: 0.4s;">
+                <div class="tool-icon" style="background:transparent;"><svg viewBox="0 0 48 48" fill="none">
+                    <rect width="48" height="48" rx="12" fill="#FF7262" />
+                    <path d="M12 24c4-8 8-8 12 0s8 8 12 0" stroke="#FFF" stroke-width="4" stroke-linecap="round"
+                      stroke-linejoin="round" />
+                  </svg></div>
+                FigJam
+              </div>
+            </div>
+            <div class="tool-pill-wrapper"
+              style="--tx: -110px; --ty: -50px; --start-x: -300px; --start-y: -200px; --rot: -15deg; --intro-delay: 0.5s; --z: 5; --i: 2;">
+              <div class="tool-pill" style="--delay: 0.8s;">
+                <div class="tool-icon" style="background:transparent;"><svg viewBox="0 0 24 24" fill="#0079BF">
+                    <path
+                      d="M19.333 2.667H4.667C3.565 2.667 2.667 3.565 2.667 4.667v14.666c0 1.102.898 2 2 2h14.666c1.102 0 2-.898 2-2V4.667c0-1.102-.898-2-2-2zM10.667 17.333H5.333V5.333h5.334v12zM18.667 12h-5.334V5.333h5.334v6.667z" />
+                  </svg></div>
+                Trello
+              </div>
+            </div>
+            <!-- Mid to Lower Level -->
+            <div class="tool-pill-wrapper"
+              style="--tx: -190px; --ty: 30px; --start-x: -400px; --start-y: 100px; --rot: -10deg; --intro-delay: 0.4s; --z: 4; --i: 3;">
+              <div class="tool-pill" style="--delay: 1.2s;">
+                <div class="tool-icon" style="background:transparent; color:#10a37f;"><svg viewBox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M22.2819 9.8211a5.9847 5.9847 0 0 0-.5157-4.9108 6.0462 6.0462 0 0 0-6.5098-2.9A6.0651 6.0651 0 0 0 4.9807 4.1818a5.9847 5.9847 0 0 0-3.9977 2.9 6.0462 6.0462 0 0 0 .7427 7.0966 5.98 5.98 0 0 0 .511 4.9107 6.051 6.051 0 0 0 6.5146 2.9001A5.9847 5.9847 0 0 0 13.2599 24a6.0557 6.0557 0 0 0 5.7718-4.2058 5.9894 5.9894 0 0 0 3.9977-2.9001 6.0557 6.0557 0 0 0-.7475-7.073zm-9.022 12.6081a4.4755 4.4755 0 0 1-2.8764-1.0408l.1419-.0804 4.7783-2.7582a.7948.7948 0 0 0 .3927-.6813v-6.7369l2.02 1.1686a.071.071 0 0 1 .038.052v5.5826a4.504 4.504 0 0 1-4.4945 4.4944zm-9.6607-4.1254a4.4708 4.4708 0 0 1-.5346-3.0137l.142.0852 4.783 2.7582a.7712.7712 0 0 0 .7806 0l5.8428-3.3685v2.3324a.0804.0804 0 0 1-.0332.0615L9.74 19.9502a4.4992 4.4992 0 0 1-6.1408-1.6464zM2.3408 7.8956a4.485 4.485 0 0 1 2.3655-1.9728V11.6a.7664.7664 0 0 0 .3879.6765l5.8144 3.3543-2.0201 1.1685a.0757.0757 0 0 1-.071 0l-4.8303-2.7865A4.504 4.504 0 0 1 2.3408 7.8956zm16.0993 3.8558L12.5973 8.3829a.0804.0804 0 0 1-.0379-.052V2.7483a4.4992 4.4992 0 0 1 6.1408 1.6464 4.4708 4.4708 0 0 1 .5346 3.0137l-.1419-.0852-4.783-2.7582a.7712.7712 0 0 0-.7806 0l-5.8428 3.3685v-2.3324a.0804.0804 0 0 1 .0332-.0615L14.26 2.0498a4.4992 4.4992 0 0 1 6.1408 1.6464zm-1.4243 4.3516a.7664.7664 0 0 0-.3879-.6765l-5.8144-3.3543 2.0201-1.1685a.0757.0757 0 0 1 .071 0l4.8303 2.7865a4.504 4.504 0 0 1-2.3655 8.1636V16.103zm-7.6111-5.7337l2.8465 1.6418-2.8465 1.6418-2.8465-1.6418 2.8465-1.6418z"
+                      fill="currentColor" />
+                  </svg></div>
+                ChatGPT
+              </div>
+            </div>
+            <div class="tool-pill-wrapper"
+              style="--tx: 180px; --ty: 10px; --start-x: 400px; --start-y: 100px; --rot: 8deg; --intro-delay: 0.3s; --z: 3; --i: 4;">
+              <div class="tool-pill" style="--delay: 1.6s;">
+                <div class="tool-icon" style="background:transparent;"><svg viewBox="0 0 24 24" fill="none">
+                    <path d="M9 2L11.5 8L17.5 10.5L11.5 13L9 19L6.5 13L0.5 10.5L6.5 8L9 2Z"
+                      fill="url(#gem_grad_final)" />
+                    <path d="M18 13L19.2 16L22.2 17.2L19.2 18.4L18 21.4L16.8 18.4L13.8 17.2L16.8 16L18 13Z"
+                      fill="url(#gem_grad_final)" />
+                    <defs>
+                      <linearGradient id="gem_grad_final" x1="0.5" y1="2" x2="22.2" y2="21.4"
+                        gradientUnits="userSpaceOnUse">
+                        <stop stop-color="#FF9B57" />
+                        <stop offset="0.5" stop-color="#B164D4" />
+                        <stop offset="1" stop-color="#4E8CFF" />
+                      </linearGradient>
+                    </defs>
+                  </svg></div>
+                Gemini
+              </div>
+            </div>
+            <!-- Base Level -->
+            <div class="tool-pill-wrapper"
+              style="--tx: -70px; --ty: 80px; --start-x: -200px; --start-y: 300px; --rot: -5deg; --intro-delay: 0.2s; --z: 2; --i: 5;">
+              <div class="tool-pill" style="--delay: 2.0s;">
+                <div class="tool-icon" style="background:transparent;"><svg viewBox="0 0 100 100">
+                    <rect width="100" height="100" rx="20" fill="#001E36" />
+                    <path fill="#31A8FF"
+                      d="M25 30h18c11 0 18 5 18 15s-7 15-18 15H35v15H25V30zm10 20h8c5 0 8-2 8-6s-3-6-8-6h-8v12zm30 15c-5 0-9-2-11-5l7-6c2 2 4 3 6 3 2 0 3-1 3-2 0-1-1-2-4-3-5-1-10-3-10-9 0-6 5-10 12-10 4 0 8 1 11 4l-6 6c-2-1-4-2-5-2-2 0-3 1-3 2 0 1 1 2 4 3 5 2 10 3 10 9 0 6-5 10-12 10z" />
+                  </svg></div>
+                Photoshop
+              </div>
+            </div>
+            <div class="tool-pill-wrapper"
+              style="--tx: 90px; --ty: 110px; --start-x: 200px; --start-y: 300px; --rot: 10deg; --intro-delay: 0.1s; --z: 1; --i: 6;">
+              <div class="tool-pill" style="--delay: 2.4s;">
+                <div class="tool-icon" style="background:transparent;"><svg viewBox="0 0 100 100">
+                    <rect width="100" height="100" rx="20" fill="#331F00" />
+                    <path fill="#FF9A00"
+                      d="M30 75h10l3-10h14l3 10h10L50 25H40L30 75zm25-18H45l5-16 5 16zm20 18h10V35H75v40zm0-45h10V20H75v10z" />
+                  </svg></div>
+                Illustrator
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS SECTION ===== -->
+  <section class="projects" id="projects">
+    <div class="section-container">
+      <div class="section-header sr">
+        <h2 class="section-title">MY WORK</h2>
+        <span class="deco-star s2" aria-hidden="true"></span>
+        <div class="section-line"></div>
+      </div>
+      <div class="projects-grid">
+        <!-- Project 1: STUNIA -->
+        <a href="https://www.behance.net/4a66af0" target="_blank" rel="noopener noreferrer" class="project-card">
+          <div class="project-thumb">
+            <img src="./cover.png" alt="STUDIVA Study App">
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="project-tag">Mobile App</span>
+              <span class="project-tag">Study App</span>
+            </div>
+            <h3 class="project-name">STUDIVA</h3>
+            <p class="project-desc">A smart study matching app designed to boost learning with focus rooms, session
+              summaries and daily reminders.</p>
+          </div>
+        </a>
+        <!-- Project 2: Souq Web Design -->
+        <a href="https://www.behance.net/gallery/243330923/SOUQ-Online-Grocery-Website" target="_blank"
+          rel="noopener noreferrer" class="project-card">
+          <div class="project-thumb">
+            <img src="./Slide 16_9 - 1.png" alt="Souq Web Design">
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="project-tag">UI/UX Case Study</span>
+              <span class="project-tag">Web Design</span>
+            </div>
+            <h3 class="project-name">Souq Web Design</h3>
+            <p class="project-desc">E-commerce grocery platform — fast delivery, fresh choices. Full responsive web
+              design with modern UI patterns.</p>
+          </div>
+        </a>
+        <!-- Project 3: Fasla Mobile App -->
+        <a href="https://www.behance.net/gallery/246190113/Fasla-Offline-Moments" target="_blank"
+          rel="noopener noreferrer" class="project-card">
+          <div class="project-thumb">
+            <img src="./Slide 16_9 - 20.png" alt="Fasla Mobile App">
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="project-tag">UI/UX Case Study</span>
+              <span class="project-tag">Mobile App</span>
+            </div>
+            <h3 class="project-name">Fasla Mobile App</h3>
+            <p class="project-desc">A community discovery and engagement app with intuitive navigation and rich content
+              exploration features.</p>
+          </div>
+        </a>
+        <!-- Project 4: Cafe Mobile App -->
+        <a href="https://www.behance.net/gallery/233739003/-(Mobile-App)" target="_blank" rel="noopener noreferrer"
+          class="project-card">
+          <div class="project-thumb">
+            <img src="./Frame 33148.png" alt="Cafe Mobile App">
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="project-tag">Mobile App</span>
+              <span class="project-tag">UI Design</span>
+            </div>
+            <h3 class="project-name">Cafe Mobile App</h3>
+            <p class="project-desc">Coffee shop ordering app with deals, promotions and a sleek browsing experience for
+              cafés nearby.</p>
+          </div>
+        </a>
+        <!-- Project 5: Arab Pay -->
+        <a href="https://www.behance.net/gallery/240195615/Money-Transfer-App-UIUX-Case-Study" target="_blank"
+          rel="noopener noreferrer" class="project-card">
+          <div class="project-thumb">
+            <img src="./Slide 16_9 - 83.png" alt="Arab Pay Mobile App">
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="project-tag">Mobile App</span>
+              <span class="project-tag">Fintech</span>
+            </div>
+            <h3 class="project-name">Arab Pay Mobile App</h3>
+            <p class="project-desc">Fintech payment solution enabling seamless transactions with modern security and
+              user-friendly design.</p>
+          </div>
+        </a>
+        <!-- Project 6: Hawy Dashboard -->
+        <a href="https://www.behance.net/gallery/246432505/HAWY-Sports-Performance-Analytics-Platform" target="_blank"
+          rel="noopener noreferrer" class="project-card">
+          <div class="project-thumb">
+            <img src="./hawy.png" alt="Hawy Dashboard">
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="project-tag">Dashboard</span>
+              <span class="project-tag">Sports Analytics</span>
+            </div>
+            <h3 class="project-name">Hawy Dashboard</h3>
+            <p class="project-desc">Sports analytics dashboard with match analysis, player stats, team attributes and
+              performance trends.</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section class="contact" id="contact">
+    <div class="section-container">
+      <div class="contact-layout">
+        <div class="contact-star sr-left">
+          <svg viewBox="0 0 100 100" fill="currentColor">
+            <path d="M50 0 L54 46 L100 50 L54 54 L50 100 L46 54 L0 50 L46 46 Z" />
+          </svg>
+        </div>
+
+        <div class="contact-text-block">
+          <h2 class="contact-heading sr">
+            <div class="contact-line-1">
+              LET'S <span class="word-work"><span class="word-work-inner">Work</span></span>
+            </div>
+            <div class="contact-line-2">TOGETHER</div>
+          </h2>
+          <p class="contact-sub sr" style="margin-top: 30px;">Ready to bring your ideas to life? Let's collaborate and
+            create something extraordinary together.</p>
+        </div>
+      </div>
+
+      <div class="social-links contact-social-bottom sr-scale">
+        <a href="https://www.behance.net/4a66af07" target="_blank" rel="noopener noreferrer" class="social-btn"
+          aria-label="Behance">
+          <span>Be</span>
+        </a>
+        <a href="https://www.linkedin.com/in/safaelshamy?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+          target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LinkedIn">
+          <span>In</span>
+        </a>
+        <a href="https://mail.google.com/mail/u/0/?tab=rm&ogbl" target="_blank" rel="noopener noreferrer"
+          class="social-btn" aria-label="Email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+            <polyline points="22,6 12,13 2,6"></polyline>
+          </svg>
+        </a>
+      </div>
+
+      <div class="loading-dots sr" aria-hidden="true"
+        style="justify-content: flex-end; margin-top: 40px; padding-right: 40px; max-width: 1100px; margin-left: auto; margin-right: auto;">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <p>&copy; 2026 safa elshamy. Crafted with passion &amp; precision.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
